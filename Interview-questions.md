@@ -169,7 +169,7 @@ Interview Answer:"To design a scalable enterprise Playwright + TypeScript framew
 
 Directory Structure:
 
-
+```
 
 ├── .github/workflows/ci.yml       # CI/CD pipeline (GitHub Actions)
 ├── config/                        # Environment configs (qa, stage, prod)
@@ -183,7 +183,7 @@ Directory Structure:
 ├── tests/                         # Test suites (.spec.ts files)
 ├── playwright.config.ts           # Central framework configuration
 └── package.json
-
+```
 Configuration (playwright.config.ts):
 
 
